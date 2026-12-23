@@ -1,6 +1,6 @@
-# 哈基咪鼠鼠 · Hajimi Codex Pet
+# 哈基米鼠鼠 · Hajimi Codex Pet
 
-一个为 Codex / ChatGPT Work 设计的非官方动画桌宠。哈机密蜀黍陪你写代码：空闲和等待时循环拍手、跳舞、收势。
+一个为 Codex / ChatGPT Work 设计的非官方动画桌宠。哈基米鼠鼠陪你写代码：空闲和等待时循环拍手、跳舞、收势。
 
 ![动作预览](Hajimi-Codex-Loop-Preview.gif)
 
@@ -15,7 +15,7 @@
 1. 下载并解压 ZIP。
 2. 在文件资源管理器地址栏输入 `%USERPROFILE%\.codex\pets` 并打开；若没有 pets 目录，可自行创建。
 3. 把解压后的 `hajimi-shushu` 文件夹放入该目录。如果已安装旧版，请先备份旧文件夹。
-4. 打开 Codex / ChatGPT Work 的设置 → Pets（伙伴），刷新并选择 **哈基咪鼠鼠**。
+4. 打开 Codex / ChatGPT Work 的设置 → Pets（伙伴），刷新并选择 **哈基米鼠鼠**。
 
 最终文件结构：
 
@@ -39,7 +39,7 @@
 
 ## 开发与构建
 
-`hajimi-shushu/` 是可直接安装的原生宠物包。 `build.py` 为生成此版本的工具脚本，需 Python 和 Pillow（支持 animated WebP）。
+ZIP 内的 `hajimi-shushu/` 是可直接安装的原生宠物包。 `build.py` 为生成此版本的工具脚本，需 Python 和 Pillow（支持 animated WebP）。
 
 要从你本人有权使用的原始素材重建，将旧版宠物包 `Hajimi-Codex.zip` 和含原始透明动画 `Hajimi.webp` 的 `Hajimi-Windows.zip` 放入仓库根目录下的 `source/`（不随仓库提供），然后运行：
 

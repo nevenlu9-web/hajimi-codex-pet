@@ -6,7 +6,10 @@ out=Path('out'); out.mkdir(exist_ok=True)
 with zipfile.ZipFile('source/Hajimi-Codex.zip') as z:
  manifest=z.read(p+'pet.json')
  previous=Image.open(io.BytesIO(z.read(p+'spritesheet.webp'))).convert('RGBA')
-assert json.loads(manifest)['id']=='hajimi-shushu'
+manifest_data=json.loads(manifest)
+assert manifest_data['id']=='hajimi-shushu'
+manifest_data['displayName']='哈基米鼠鼠'
+manifest=(json.dumps(manifest_data,ensure_ascii=False,indent=2)+'\n').encode()
 with zipfile.ZipFile('source/Hajimi-Windows.zip') as z:
  source=Image.open(io.BytesIO(z.read('Hajimi.webp')))
 sequences={0:([4,18,92,140,178,310],[280,110,110,140,140,320],'IDLE'),6:([8,22,131,153,183,306],[150,150,150,150,150,260],'WAITING')}
